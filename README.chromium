@@ -54,6 +54,10 @@ following changes which are not merged to upstream:
   This patch resolves an O(n^2) slowdown issue when JPEG files contain an
   enormous number of markers; this would only occur in a maliciouly-crafted
   image, or through fuzzing.
+* Merged upstream
+  https://github.com/libjpeg-turbo/libjpeg-turbo/commit/9b704f96b2dccc54363ad7a2fe8e378fc1a2893b,
+  which fixes an use-of-uninitialized-value MSAN crash when dealing with
+  truncated progressive inputs.
 * Patches to enable running the upstream unit tests through GTest.
   The upstream unit tests are defined here under the section 'TESTS':
   https://github.com/libjpeg-turbo/libjpeg-turbo/blob/master/CMakeLists.txt
