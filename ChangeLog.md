@@ -18,6 +18,11 @@ CPUs that do not support them, an illegal instruction error occurred.  The SIMD
 dispatchers now ensure that the SIMD support variable is initialized before
 dispatching based on its value.
 
+2. Fixed two minor issues in the interblock smoothing algorithm that caused
+mathematical (but not necessarily perceptible) edge block errors when
+decompressing progressive JPEG images exactly two MCU blocks in width or that
+use vertical chrominance subsampling.
+
 
 2.1.5
 =====
