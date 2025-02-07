@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "27110043_49617cc2",
+        "filename": "README.chromium",
+        "patchSetId": 2
+      },
+      "lineNbr": 59,
+      "author": {
+        "id": 1000805
+      },
+      "writtenOn": "2025-02-07T22:00:09Z",
+      "side": 1,
+      "message": "Nit: 80 cols",
+      "revId": "341a9bbd9fe279b47a277e8c9b528df7e5302deb",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
