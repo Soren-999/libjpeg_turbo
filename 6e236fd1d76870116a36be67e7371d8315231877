@@ -16,6 +16,24 @@
       "message": "Should we try to roll the whole dep forward?",
       "revId": "6e236fd1d76870116a36be67e7371d8315231877",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "58ae03f6_740c7c02",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003156
+      },
+      "writtenOn": "2025-02-10T18:22:13Z",
+      "side": 1,
+      "message": "I think that would make sense, the current version is about 2 years old.  Reading the description, rolling does not sound like a trivial task though: there are local modifications that would have to be patched manually.\n\nThis CL is motivated by a recently uncovered MSAN issue, and cherry-picking seems like the least risky and most expedient way to get it patched.\n\nI propose we tackle the roll separately.  It\u0027s also not clear who the best owner would be, afaict we lost all googler owners.  Should we consider someone from Skia to replace scroggo@?",
+      "parentUuid": "8889e3f4_a2a273a9",
+      "revId": "6e236fd1d76870116a36be67e7371d8315231877",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
