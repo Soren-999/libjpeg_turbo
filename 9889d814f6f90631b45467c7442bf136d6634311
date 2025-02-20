@@ -34,6 +34,24 @@
       "parentUuid": "47be5c0a_72ac843b",
       "revId": "9889d814f6f90631b45467c7442bf136d6634311",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "352c6304_23493154",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 7
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003156
+      },
+      "writtenOn": "2025-02-20T20:56:25Z",
+      "side": 1,
+      "message": "Thanks Jonathan, that would be super helpful!\n\nIn order build Chromium, I had to update a couple of include paths in third-party PDFium (they hard-code the header location which has changed in 3.1.0).  Let me see if I can upstream a fix, I think we\u0027ll need that for DEPS roll testing.",
+      "parentUuid": "80b1e596_b5c8f746",
+      "revId": "9889d814f6f90631b45467c7442bf136d6634311",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
