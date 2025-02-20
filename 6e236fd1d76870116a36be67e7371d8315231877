@@ -52,6 +52,24 @@
       "parentUuid": "58ae03f6_740c7c02",
       "revId": "6e236fd1d76870116a36be67e7371d8315231877",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "95a2d289_986b12ec",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003156
+      },
+      "writtenOn": "2025-02-20T20:22:43Z",
+      "side": 1,
+      "message": "\u003e Sure, sounds good.\n\nI\u0027d need another +1 to land this, but let\u0027s see if the roll (https://crrev.com/c/chromium/deps/libjpeg_turbo/+/62646833) goes through first.\n\n\u003e I don\u0027t have access to the linked bug, but https://cve.mitre.org/cgi-bin/cvekey.cgi?keyword\u003dlibjpeg suggests that this cherry-pick might not be the only thing we want. So doing a full roll might be better.\n\nAdded you to the bug in case you\u0027re curious, but basically the clamping conditions here [1] are kinda wonky and allow `next_next_block_row` to reach out into the unread portion of the buffer.  That happens to be addressed (incidentally?) in this PR.\n\n\n[1] https://chromium.googlesource.com/chromium/deps/libjpeg_turbo/+/refs/heads/main/jdcoefct.c#562",
+      "parentUuid": "26bd832a_76dcc298",
+      "revId": "6e236fd1d76870116a36be67e7371d8315231877",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
