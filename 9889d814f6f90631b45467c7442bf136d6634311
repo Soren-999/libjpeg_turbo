@@ -16,6 +16,24 @@
       "message": "Patch set #1 is a \"clean\" drop of 3.1.0, while the local modifications are in subsequent sets: https://chromium-review.googlesource.com/c/chromium/deps/libjpeg_turbo/+/6264683/1..7\n\nI tried to replicate all local changes from the previous version, but without test bots my confidence level is not particularly high.  libjpeg_turbo_unittests is building and passing locally (Linux/x86_64), as are blink\u0027s web tests.  Are there any extra pre-flight tests we can run to ensure we\u0027re not breaking other platforms?\n\nMigrating clients is also non-trivial because of the build setup and source location changes.  So far I\u0027ve found pdfium (hard-coded header paths) and skia (bespoke BUILD.gn) will need some work.\n\nThe roll adds about 100KB in binary size.",
       "revId": "9889d814f6f90631b45467c7442bf136d6634311",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "80b1e596_b5c8f746",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 7
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1247893
+      },
+      "writtenOn": "2025-02-20T20:25:53Z",
+      "side": 1,
+      "message": "Hi Florin, thank you very much for the patch.\n\nIn terms of additional testing, we can do a few things:\n- I can cherry-pick this change and locally build+test on Arm Android platforms.\n- I can create a DEPS roll that takes this review/latest patchset as the reference for libjpeg-turbo and then run it through the try-bots. This should run all Chromium integration tests on all platforms supported by Chromium.\n\nJust FYI, it will probably take me until some time early next week to do both of the above, as well as take a look at the diff.",
+      "parentUuid": "47be5c0a_72ac843b",
+      "revId": "9889d814f6f90631b45467c7442bf136d6634311",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
