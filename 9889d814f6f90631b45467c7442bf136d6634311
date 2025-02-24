@@ -70,6 +70,29 @@
       "parentUuid": "352c6304_23493154",
       "revId": "9889d814f6f90631b45467c7442bf136d6634311",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e72a8a0b_2b82674a",
+        "filename": "src/jpeg_nbits.h",
+        "patchSetId": 7
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 1247893
+      },
+      "writtenOn": "2025-02-24T14:25:37Z",
+      "side": 1,
+      "message": "We have defined USE_CLZ_INTRINSIC unconditionally in the BUILD.gn file, so this fails to build on Arm platforms with:\n\nerror: \u0027USE_CLZ_INTRINSIC\u0027 macro redefined\n\nI think we can delete the highlighted block and modify the larger comment above to say that USE_CLZ_INTRINSIC is defined unconditionally in BUILD.gn.\n\nWith this change, libjpeg_turbo_unittests builds fine. All tests pass on an AArch64 Android target.",
+      "range": {
+        "startLine": 24,
+        "startChar": 0,
+        "endLine": 30,
+        "endChar": 6
+      },
+      "revId": "9889d814f6f90631b45467c7442bf136d6634311",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
