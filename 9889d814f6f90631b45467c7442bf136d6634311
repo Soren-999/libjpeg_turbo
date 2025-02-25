@@ -143,6 +143,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "96860449_629487b7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 7
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1001629
+      },
+      "writtenOn": "2025-02-25T19:36:08Z",
+      "side": 1,
+      "message": "(Is the bug intentionally private? I can\u0027t see it.)",
+      "parentUuid": "dd7def3f_223e467a",
+      "revId": "9889d814f6f90631b45467c7442bf136d6634311",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "e72a8a0b_2b82674a",
