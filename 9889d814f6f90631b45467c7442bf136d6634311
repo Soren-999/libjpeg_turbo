@@ -161,6 +161,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "719ee44c_865e97dc",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 7
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003156
+      },
+      "writtenOn": "2025-02-25T21:30:35Z",
+      "side": 1,
+      "message": "I used a \"vulnerability\" tag initially, which must have restricted the access.  Should be fixed now.",
+      "parentUuid": "96860449_629487b7",
+      "revId": "9889d814f6f90631b45467c7442bf136d6634311",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "e72a8a0b_2b82674a",
