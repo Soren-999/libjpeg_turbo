@@ -125,6 +125,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "dc6a40de_114a105c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 7
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003156
+      },
+      "writtenOn": "2025-02-25T15:07:54Z",
+      "side": 1,
+      "message": "Oh, I see the pdfium CL has already rolled.  At this point I think we should be good to roll this into Chromium.",
+      "parentUuid": "c127ed70_8e26c853",
+      "revId": "9889d814f6f90631b45467c7442bf136d6634311",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "e72a8a0b_2b82674a",
@@ -186,6 +204,30 @@
       "side": 1,
       "message": "Given the larger comment starting on line 11, I think the default behaviour is that this should be enabled by default, apart from on x86 platforms that have a slow implementation of bsr. I don\u0027t think you\u0027ll get this additional guard usptreamed.\n\nI think a better solution would be to leave this file as vanilla upstream and then conditionally define USE_CLZ_INTRINSIC in BUILD.gn if target_cpu is x86 or x86_64.",
       "parentUuid": "b73632c7_60b5659c",
+      "range": {
+        "startLine": 24,
+        "startChar": 0,
+        "endLine": 30,
+        "endChar": 6
+      },
+      "revId": "9889d814f6f90631b45467c7442bf136d6634311",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8b8a3304_055542ea",
+        "filename": "src/jpeg_nbits.h",
+        "patchSetId": 7
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 1003156
+      },
+      "writtenOn": "2025-02-25T15:07:54Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "1ad353c8_c173223a",
       "range": {
         "startLine": 24,
         "startChar": 0,
