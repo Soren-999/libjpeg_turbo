@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3773fa20_1766f4cf",
+        "filename": "BUILD.gn",
+        "patchSetId": 9
+      },
+      "lineNbr": 342,
+      "author": {
+        "id": 1247893
+      },
+      "writtenOn": "2025-02-25T14:32:05Z",
+      "side": 1,
+      "message": "Let\u0027s pull this out and guard on:\n\nif (current_cpu \u003d\u003d \"x86\" || current_cpu \u003d\u003d \"x64\") {\n  defines +\u003d [ \"USE_CLZ_INTRINSIC\" ]\n}",
+      "range": {
+        "startLine": 342,
+        "startChar": 4,
+        "endLine": 342,
+        "endChar": 58
+      },
+      "revId": "0828f448982e2a3719326e7e8eee7de7f9eaa2db",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
