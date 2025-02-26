@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7a4b8e21_06595f9f",
+        "filename": "BUILD.gn",
+        "patchSetId": 11
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1247893
+      },
+      "writtenOn": "2025-02-26T20:24:11Z",
+      "side": 1,
+      "message": "Some/all of these need to move inside src/",
+      "range": {
+        "startLine": 20,
+        "startChar": 4,
+        "endLine": 25,
+        "endChar": 23
+      },
+      "revId": "1d4fa85208543f8f3c9e4d28fe5f4fe7c4541443",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
