@@ -46,6 +46,30 @@
       },
       "revId": "1d4fa85208543f8f3c9e4d28fe5f4fe7c4541443",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "07dc1179_e90e9a0c",
+        "filename": "BUILD.gn",
+        "patchSetId": 11
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1003156
+      },
+      "writtenOn": "2025-02-27T15:07:23Z",
+      "side": 1,
+      "message": "Looking at the test roll, I think this should be good to go:\n\n  * the presubmit errors seem related to using a CL in the DEPS roll and should go away with a real roll (https://ci.chromium.org/ui/p/chromium/builders/try/chromium_presubmit/3175761/overview)\n  * there are 3 image tests which require a trivial rebaseline (https://chromium-layout-test-archives.storage.googleapis.com/results.html?json\u003dchromium/try/win-rel/931500/blink_web_tests%20%28with%20patch%29/full_results_jsonp.js)\n  * binary size increase errors - I presume we\u0027ll just have to override these? (https://ci.chromium.org/ui/p/chromium/builders/try/android-binary-size/2197114/overview)",
+      "parentUuid": "01aa7a5d_d100f7b5",
+      "range": {
+        "startLine": 20,
+        "startChar": 4,
+        "endLine": 25,
+        "endChar": 23
+      },
+      "revId": "1d4fa85208543f8f3c9e4d28fe5f4fe7c4541443",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
