@@ -16,6 +16,24 @@
       "message": "This kind of failure[1] is because we need to update the golden reference images in the blink_web_tests (in the same way libjpeg-turbo unit test MD5 hashes were updated upstream.)\n\n[1] https://luci-milo.appspot.com/ui/inv/build-8721772015792471393/test-results?q\u003dimages%2Fyuv-decode-eligible%2Fjpeg-missing-eoi.html\u0026sortby\u003d\u0026groupby\u003d",
       "revId": "04bc0e632138b8bf0b1964542c05e7f7fc14d0be",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "294f1ad8_32790826",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 12
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003156
+      },
+      "writtenOn": "2025-02-27T15:56:11Z",
+      "side": 1,
+      "message": "Right, rebaselining those images will be part of the DEPS roll CL.",
+      "parentUuid": "43d7f815_5604651e",
+      "revId": "04bc0e632138b8bf0b1964542c05e7f7fc14d0be",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
