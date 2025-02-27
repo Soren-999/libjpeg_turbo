@@ -70,6 +70,30 @@
       },
       "revId": "1d4fa85208543f8f3c9e4d28fe5f4fe7c4541443",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d5de856b_7fcf7bfa",
+        "filename": "BUILD.gn",
+        "patchSetId": 11
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1001629
+      },
+      "writtenOn": "2025-02-27T16:32:39Z",
+      "side": 1,
+      "message": "\u003e binary size increase errors - I presume we\u0027ll just have to override these?\n\nYes.",
+      "parentUuid": "07dc1179_e90e9a0c",
+      "range": {
+        "startLine": 20,
+        "startChar": 4,
+        "endLine": 25,
+        "endChar": 23
+      },
+      "revId": "1d4fa85208543f8f3c9e4d28fe5f4fe7c4541443",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
