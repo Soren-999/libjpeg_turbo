@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "02ebc091_32f51a4b",
+        "filename": "src/jconfigint.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 103,
+      "author": {
+        "id": 1003155
+      },
+      "writtenOn": "2025-03-03T17:00:42Z",
+      "side": 0,
+      "message": "This block disables SIMD for 12 and 16 bit precisions.  It is no longer needed because in BUILD.gn we don\u0027t enable SIMD for those precisions anymore.",
+      "range": {
+        "startLine": 88,
+        "startChar": 0,
+        "endLine": 103,
+        "endChar": 6
+      },
+      "revId": "04bc0e632138b8bf0b1964542c05e7f7fc14d0be",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
