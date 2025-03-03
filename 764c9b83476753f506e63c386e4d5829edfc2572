@@ -16,6 +16,57 @@
       "message": "This was caught post-roll (https://ci.chromium.org/ui/p/chromium/builders/ci/Linux%20MSan%20Builder/88704/overview): \n\n```\nERROR at //build/config/BUILDCONFIG.gn:546:5: Source file not found.\n    target(_target_type, target_name) {\n    ^----------------------------------\nThe target:\n  //third_party/libjpeg_turbo:libjpeg\nhas a source file:\n  //third_party/libjpeg_turbo/jsimd_none.c\nwhich was not found.\n```\n\nUploading from my Google account to hopefully help with review-enforcement.",
       "revId": "764c9b83476753f506e63c386e4d5829edfc2572",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a8e82fd2_957a0b0e",
+        "filename": "BUILD.gn",
+        "patchSetId": 2
+      },
+      "lineNbr": 190,
+      "author": {
+        "id": 1001629
+      },
+      "writtenOn": "2025-03-03T22:58:01Z",
+      "side": 1,
+      "message": "remove debug printf",
+      "revId": "764c9b83476753f506e63c386e4d5829edfc2572",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6b3774f1_11249103",
+        "filename": "BUILD.gn",
+        "patchSetId": 2
+      },
+      "lineNbr": 194,
+      "author": {
+        "id": 1001629
+      },
+      "writtenOn": "2025-03-03T22:58:01Z",
+      "side": 1,
+      "message": "Do the defines have to be present for clients of this library? If not, maybe adding `configs \u003d [ \":libjpeg_simd_config\" ]` (without `public_`) to all the targets in this file that need it is a bit easier to read?",
+      "revId": "764c9b83476753f506e63c386e4d5829edfc2572",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "21292890_921fb807",
+        "filename": "BUILD.gn",
+        "patchSetId": 2
+      },
+      "lineNbr": 233,
+      "author": {
+        "id": 1001629
+      },
+      "writtenOn": "2025-03-03T22:58:01Z",
+      "side": 1,
+      "message": "remove debug printf",
+      "revId": "764c9b83476753f506e63c386e4d5829edfc2572",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
