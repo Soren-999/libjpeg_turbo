@@ -168,17 +168,34 @@ if (current_cpu == "x86" || current_cpu == "x64") {
   }
 }
 
+config("libjpeg_simd_config") {
+  if (current_cpu == "x86" || current_cpu == "x64") {
+    defines = [ "WITH_SIMD" ]
+  } else if ((current_cpu == "arm" || current_cpu == "arm64") && arm_use_neon) {
+    defines = [
+      "NEON_INTRINSICS",
+      "WITH_SIMD",
+    ]
+  }
+}
+
 static_library("simd") {
   include_dirs = [ "." ]
   deps = [ ":libjpeg_headers" ]
   defines = [ "MANGLE_JPEG_NAMES" ]
 
-  if (current_cpu == "x86") {
+  if (is_msan && (current_cpu == "x86" || current_cpu == "x64")) {
+    # MemorySanitizer doesn't support assembly code, so keep it disabled in x86
+    # and x64 MSan builds for now.
+    print("libjpeg-turbo SIMD disabled for MSAN")
+  } else if (current_cpu == "x86") {
     deps += [ ":simd_asm" ]
     sources = [ "simd/i386/jsimd.c" ]
+    public_configs = [ ":libjpeg_simd_config" ]
   } else if (current_cpu == "x64") {
     deps += [ ":simd_asm" ]
     sources = [ "simd/x86_64/jsimd.c" ]
+    public_configs = [ ":libjpeg_simd_config" ]
   } else if ((current_cpu == "arm" || current_cpu == "arm64") && arm_use_neon) {
     include_dirs += [ "simd/arm/" ]
 
@@ -209,12 +226,11 @@ static_library("simd") {
       ]
     }
 
-    defines += [ "NEON_INTRINSICS" ]
-
     configs -= [ "//build/config/compiler:default_optimization" ]
     configs += [ "//build/config/compiler:optimize_speed" ]
+    public_configs = [ ":libjpeg_simd_config" ]
   } else {
-    sources = [ "jsimd_none.c" ]
+    print("libjpeg-turbo SIMD not supported for", current_cpu)
   }
 
   if (is_win) {
@@ -304,7 +320,6 @@ static_library("libjpeg16") {
   sources = libjpeg16_sources
 
   defines = [
-    "WITH_SIMD",
     "NO_GETENV",
     "NO_PUTENV",
     "BITS_IN_JSAMPLE=16",
@@ -320,7 +335,6 @@ static_library("libjpeg12") {
   sources = libjpeg12_sources
 
   defines = [
-    "WITH_SIMD",
     "NO_GETENV",
     "NO_PUTENV",
     "BITS_IN_JSAMPLE=12",
@@ -336,7 +350,6 @@ static_library("libjpeg") {
   sources = libjpeg_sources
 
   defines = [
-    "WITH_SIMD",
     "NO_GETENV",
     "NO_PUTENV",
   ]
@@ -346,26 +359,18 @@ static_library("libjpeg") {
   public_configs = [ ":libjpeg_config" ]
   public_deps = [
     ":libjpeg_headers",
+  ]
+
+  deps = [
     ":libjpeg12",
     ":libjpeg16",
+    ":simd",
   ]
 
   if (current_cpu == "x86" || current_cpu == "x64") {
     # Avoid the 64K jpeg_nbits table.
     # Note: USE_CLZ_INTRINSIC is enabled by default for Arm (jpeg_nbits.h)
     defines += [ "USE_CLZ_INTRINSIC" ]
-  }
-
-  # MemorySanitizer doesn't support assembly code, so keep it disabled in x86
-  # and x64 MSan builds for now.
-  if (is_msan && (current_cpu == "x86" || current_cpu == "x64")) {
-    sources += [ "jsimd_none.c" ]
-  } else {
-    public_deps += [ ":simd" ]
-
-    if ((current_cpu == "arm" || current_cpu == "arm64") && arm_use_neon) {
-      defines += [ "NEON_INTRINSICS" ]
-    }
   }
 }
 
@@ -379,7 +384,6 @@ turbojpeg_ppm_sources = [
 static_library("turbojpeg_ppm16") {
   sources = turbojpeg_ppm_sources
   defines = [
-    "WITH_SIMD",
     "BMP_SUPPORTED",
     "PPM_SUPPORTED",
     "BITS_IN_JSAMPLE=16",
@@ -394,7 +398,6 @@ static_library("turbojpeg_ppm16") {
 static_library("turbojpeg_ppm12") {
   sources = turbojpeg_ppm_sources
   defines = [
-    "WITH_SIMD",
     "BMP_SUPPORTED",
     "PPM_SUPPORTED",
     "BITS_IN_JSAMPLE=12",
@@ -417,7 +420,6 @@ static_library("turbojpeg") {
   ]
 
   defines = [
-    "WITH_SIMD",
     "BMP_SUPPORTED",
     "PPM_SUPPORTED",
   ]
@@ -427,6 +429,9 @@ static_library("turbojpeg") {
   public_configs = [ ":libjpeg_config" ]
   public_deps = [
     ":libjpeg",
+  ]
+  deps = [
+    ":simd",
     ":turbojpeg_ppm12",
     ":turbojpeg_ppm16",
   ]
@@ -446,7 +451,6 @@ if (build_with_chromium) {
 
     defines = [
       "GTEST",
-      "WITH_SIMD",
       "BMP_SUPPORTED",
       "PPM_SUPPORTED",
       "BITS_IN_JSAMPLE=12",
@@ -479,6 +483,7 @@ if (build_with_chromium) {
 
     deps = [
       ":rdcolmap12",
+      ":simd",
       ":turbojpeg",
       "//base",
       "//testing/gtest",
@@ -489,7 +494,6 @@ if (build_with_chromium) {
 
     defines = [
       "GTEST",
-      "WITH_SIMD",
       "BMP_SUPPORTED",
       "PPM_SUPPORTED",
     ]
