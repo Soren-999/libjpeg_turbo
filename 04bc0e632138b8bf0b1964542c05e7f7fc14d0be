@@ -46,6 +46,30 @@
       },
       "revId": "04bc0e632138b8bf0b1964542c05e7f7fc14d0be",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7a75c8a4_5fb6fa75",
+        "filename": "src/jconfigint.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 103,
+      "author": {
+        "id": 1003155
+      },
+      "writtenOn": "2025-03-04T19:48:50Z",
+      "side": 0,
+      "message": "I gave it a shot, and it\u0027s kinda tricky to convince myself that this header is being pulled in all the places that test `WITH_SIMD` (there is also `jconfig.h` and I\u0027m not sure about the differences in use/reach).\n\nWe\u0027d have to add it to our gtest wrappers, which is not a big deal, but some other libjpeg headers use `WITH_SIMD` without including this explicitly - so we\u0027d have to update those or hope that all their clients include the right headers in the right order.\n\nControlling the flag in GN seems more robust at the moment, I\u0027d prefer to keep it that way unless you feel strongly.",
+      "parentUuid": "2af10fba_53d386b1",
+      "range": {
+        "startLine": 88,
+        "startChar": 0,
+        "endLine": 103,
+        "endChar": 6
+      },
+      "revId": "04bc0e632138b8bf0b1964542c05e7f7fc14d0be",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
