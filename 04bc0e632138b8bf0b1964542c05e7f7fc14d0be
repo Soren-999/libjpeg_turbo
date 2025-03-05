@@ -70,6 +70,30 @@
       },
       "revId": "04bc0e632138b8bf0b1964542c05e7f7fc14d0be",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ace9cd36_676123d3",
+        "filename": "src/jconfigint.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 103,
+      "author": {
+        "id": 1001629
+      },
+      "writtenOn": "2025-03-05T02:56:44Z",
+      "side": 0,
+      "message": "No strong opinion. If you prefer doing this in GN that works for me 😊",
+      "parentUuid": "7a75c8a4_5fb6fa75",
+      "range": {
+        "startLine": 88,
+        "startChar": 0,
+        "endLine": 103,
+        "endChar": 6
+      },
+      "revId": "04bc0e632138b8bf0b1964542c05e7f7fc14d0be",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
