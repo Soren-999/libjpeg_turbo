@@ -1,6 +1,23 @@
 {
   "comments": [
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "b1a47d0e_762b4425",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1247893
+      },
+      "writtenOn": "2025-03-06T15:45:11Z",
+      "side": 1,
+      "message": "We have rolled to 3.1.0[1], so this change is now obsolete.\n[1] https://chromium-review.googlesource.com/c/chromium/src/+/6329096",
+      "revId": "6bb898ec5004d561fc9fcd1b3c12f244cf03c781",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "4e0f0f47_5539d646",
