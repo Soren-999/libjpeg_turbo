@@ -34,6 +34,23 @@
       "parentUuid": "39187d4c_e2c72d60",
       "revId": "2f934d9f4669b8304591abee1de75d98d92fc6de",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8e043dcd_cf9654ea",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 16
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1247893
+      },
+      "writtenOn": "2025-03-06T15:44:10Z",
+      "side": 1,
+      "message": "This is now obsolete given https://chromium-review.googlesource.com/c/chromium/src/+/6329096",
+      "revId": "2f934d9f4669b8304591abee1de75d98d92fc6de",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
