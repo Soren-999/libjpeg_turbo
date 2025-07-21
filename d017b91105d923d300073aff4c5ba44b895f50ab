@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d612a8b4_a8fc52ae",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1247893
+      },
+      "writtenOn": "2025-07-21T20:50:45Z",
+      "side": 1,
+      "message": "Hi Jordan, when I click the bug tracker issue it says access denied. Could you summarize here for me to get the context for the change?",
+      "revId": "d017b91105d923d300073aff4c5ba44b895f50ab",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
