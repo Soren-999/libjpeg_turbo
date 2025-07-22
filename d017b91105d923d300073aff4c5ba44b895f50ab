@@ -16,6 +16,24 @@
       "message": "Hi Jordan, when I click the bug tracker issue it says access denied. Could you summarize here for me to get the context for the change?",
       "revId": "d017b91105d923d300073aff4c5ba44b895f50ab",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "30b8dd22_578338c2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3388142
+      },
+      "writtenOn": "2025-07-22T00:53:52Z",
+      "side": 1,
+      "message": "We\u0027ve introduced an allowlist of license IDs to match the spdx standard ids. I\u0027m just setting \u0027BSD-3\u0027 to the correct ID \u0027BSD-3-Clause\u0027.\n\nYou can read more about spdx at https://spdx.org/licenses/",
+      "parentUuid": "d612a8b4_a8fc52ae",
+      "revId": "d017b91105d923d300073aff4c5ba44b895f50ab",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
