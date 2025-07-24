@@ -51,6 +51,23 @@
       "message": "Thanks for the clarification.",
       "revId": "d017b91105d923d300073aff4c5ba44b895f50ab",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "825e7493_043997fc",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1189229
+      },
+      "writtenOn": "2025-07-24T17:10:56Z",
+      "side": 1,
+      "message": "Also LGTM",
+      "revId": "d017b91105d923d300073aff4c5ba44b895f50ab",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
