@@ -1,7 +1,11 @@
 Name: libjpeg-turbo
 URL: https://github.com/libjpeg-turbo/libjpeg-turbo/
 Version: 3.1.0
+<<<<<<< PATCH SET (93f906a5139724a2651e98b36cd0ddc614b46572 Fix: Correct license issues in README.chromium)
+||||||| BASE      (e14cbfaa85529d47f9f55b0f104a579c1061f9ad Fix non-SIMD (MSan) builds)
+=======
 Revision: 20ade4dea9589515a69793e447a6c6220b464535
+>>>>>>> BASE      (d2d3546f9173f5cc0e4378018aa7ccf3a4875cc3 Fix metadata for libjpeg-turbo)
 License: IJG, BSD-3-Clause, Zlib
 License File: LICENSE.md
 Security Critical: yes
