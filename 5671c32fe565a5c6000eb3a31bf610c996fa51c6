@@ -16,6 +16,23 @@
       "message": "alphonsea: PTAL!",
       "revId": "5671c32fe565a5c6000eb3a31bf610c996fa51c6",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4efb83ee_cfb80c45",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1583787
+      },
+      "writtenOn": "2025-10-24T18:21:11Z",
+      "side": 1,
+      "message": "This LGTM!",
+      "revId": "5671c32fe565a5c6000eb3a31bf610c996fa51c6",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
