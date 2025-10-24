@@ -28,29 +28,49 @@
 
 extern "C" int tjbench(int argc, char *argv[]);
 
-// Test image files and their expected MD5 sums.
+// Test image files and their expected SHA-256 sums.
 const static std::vector<std::pair<const std::string,
-                                   const std::string>> IMAGE_MD5_BASELINE = {
-  { "testout_tile_GRAY_Q95_8x8.ppm", "2c3b567086e6ca0c5e6d34ad8d6f6fe8" },
-  { "testout_tile_420_Q95_8x8.ppm", "efca1bdf0226df01777137778cf986ec" },
-  { "testout_tile_422_Q95_8x8.ppm", "c300553ce1b3b90fd414ec96b62fe988" },
-  { "testout_tile_444_Q95_8x8.ppm", "87bd58005eec73f0f313c8e38d0d793c" },
-  { "testout_tile_GRAY_Q95_16x16.ppm", "2c3b567086e6ca0c5e6d34ad8d6f6fe8" },
-  { "testout_tile_420_Q95_16x16.ppm", "8c92c7453870d9e11c6d1dec3a8c9101" },
-  { "testout_tile_422_Q95_16x16.ppm", "6559ddb1191f5b2d3eb41081b254c4e0" },
-  { "testout_tile_444_Q95_16x16.ppm", "87bd58005eec73f0f313c8e38d0d793c" },
-  { "testout_tile_GRAY_Q95_32x32.ppm", "2c3b567086e6ca0c5e6d34ad8d6f6fe8" },
-  { "testout_tile_420_Q95_32x32.ppm", "3f7651872a95e469d1c7115f1b11ecef" },
-  { "testout_tile_422_Q95_32x32.ppm", "58691797f4584c4c5ed5965a6bb9aec0" },
-  { "testout_tile_444_Q95_32x32.ppm", "87bd58005eec73f0f313c8e38d0d793c" },
-  { "testout_tile_GRAY_Q95_64x64.ppm", "2c3b567086e6ca0c5e6d34ad8d6f6fe8" },
-  { "testout_tile_420_Q95_64x64.ppm", "f64c71af03fdea12363b62f1a3096aab" },
-  { "testout_tile_422_Q95_64x64.ppm", "7f9e34942ae46af7b784f459ec133f5e" },
-  { "testout_tile_444_Q95_64x64.ppm", "87bd58005eec73f0f313c8e38d0d793c" },
-  { "testout_tile_GRAY_Q95_128x128.ppm", "2c3b567086e6ca0c5e6d34ad8d6f6fe8" },
-  { "testout_tile_420_Q95_128x128.ppm", "5a5ef57517558c671bf5e75793588d69" },
-  { "testout_tile_422_Q95_128x128.ppm", "6afcb77580d85dd3eacb04b3c2bc7710" },
-  { "testout_tile_444_Q95_128x128.ppm", "87bd58005eec73f0f313c8e38d0d793c" },
+                                   const std::string>> IMAGE_SHA256_BASELINE = {
+  { "testout_tile_GRAY_Q95_8x8.ppm",
+    "94632D15BE39F1279906FD0AD5FC469153AAC255A214D33F92DDE73CE62A5E68" },
+  { "testout_tile_420_Q95_8x8.ppm",
+    "606BECEA1D43C833437B5DF66C6972784E88BEF462B222580A175C5471F85752" },
+  { "testout_tile_422_Q95_8x8.ppm",
+    "AE6178AD46B937EA4BE90D02C629E1B2832D0860DF6E3B79965B1E898DC0770A" },
+  { "testout_tile_444_Q95_8x8.ppm",
+    "7397EEBA1852F3FE58D736C5FC4F24178544DA08E417EE3561649DE6CB642384" },
+  { "testout_tile_GRAY_Q95_16x16.ppm",
+    "94632D15BE39F1279906FD0AD5FC469153AAC255A214D33F92DDE73CE62A5E68" },
+  { "testout_tile_420_Q95_16x16.ppm",
+    "CD62A96744FF3D0F23650C4DD144CC507FE133F253EE0E972ED7CD43DB5D1215" },
+  { "testout_tile_422_Q95_16x16.ppm",
+    "FAD3F3222925FA9636F3EF5D54DE4A0AD37D878F364FC21D81C08FD9A9ED44BF" },
+  { "testout_tile_444_Q95_16x16.ppm",
+    "7397EEBA1852F3FE58D736C5FC4F24178544DA08E417EE3561649DE6CB642384" },
+  { "testout_tile_GRAY_Q95_32x32.ppm",
+    "94632D15BE39F1279906FD0AD5FC469153AAC255A214D33F92DDE73CE62A5E68" },
+  { "testout_tile_420_Q95_32x32.ppm",
+    "663890543B9B867DB9F67EE1CCFD4E4052C6AD5F49E5AF9696FAF304E25EC62D" },
+  { "testout_tile_422_Q95_32x32.ppm",
+    "3EA7C44CADE1686A9C7C2A975780D15147E3A5CE1ED2C412D645E41AE2C8BFFF" },
+  { "testout_tile_444_Q95_32x32.ppm",
+    "7397EEBA1852F3FE58D736C5FC4F24178544DA08E417EE3561649DE6CB642384" },
+  { "testout_tile_GRAY_Q95_64x64.ppm",
+    "94632D15BE39F1279906FD0AD5FC469153AAC255A214D33F92DDE73CE62A5E68" },
+  { "testout_tile_420_Q95_64x64.ppm",
+    "3902B8478E57048062E2E96CB2C91A235CB6EA3D90485604121ECFB710525F90" },
+  { "testout_tile_422_Q95_64x64.ppm",
+    "D02D02B60262FA5BBD48C34F12672D6CA17E3971527C2D4E3C9F4DA217DA5E7D" },
+  { "testout_tile_444_Q95_64x64.ppm",
+    "7397EEBA1852F3FE58D736C5FC4F24178544DA08E417EE3561649DE6CB642384" },
+  { "testout_tile_GRAY_Q95_128x128.ppm",
+    "94632D15BE39F1279906FD0AD5FC469153AAC255A214D33F92DDE73CE62A5E68" },
+  { "testout_tile_420_Q95_128x128.ppm",
+    "2ACF107DE52D18B8F04E077D3D21908A0F52B4E7AA617952A65D083DD112465A" },
+  { "testout_tile_422_Q95_128x128.ppm",
+    "D783048F29F3E275A3271BA2EE1C6E5C18A937204D203032EFD6EC1AEA281D01" },
+  { "testout_tile_444_Q95_128x128.ppm",
+    "7397EEBA1852F3FE58D736C5FC4F24178544DA08E417EE3561649DE6CB642384" },
 };
 
 class TJBenchTest : public
@@ -96,31 +116,38 @@ TEST_P(TJBenchTest, TestTileBaseline) {
   // Construct path for test image file.
   base::FilePath test_image_path(GetTargetDirectory());
   test_image_path = test_image_path.AppendASCII(std::get<0>(GetParam()));
-  // Read test image as string and compute MD5 sum.
-  std::string test_image_data;
-  ASSERT_TRUE(base::ReadFileToString(test_image_path, &test_image_data));
-  const std::string md5 = base::MD5String(test_image_data);
-  // Compare expected MD5 sum against that of test image.
-  EXPECT_EQ(std::get<1>(GetParam()), md5);
+
+  // Compare expected SHA-256 sum against that of test image.
+  EXPECT_TRUE(CompareFileAndSha256(test_image_path, std::get<1>(GetParam())));
 }
 
 INSTANTIATE_TEST_SUITE_P(TestTileBaseline,
                          TJBenchTest,
-                         ::testing::ValuesIn(IMAGE_MD5_BASELINE));
+                         ::testing::ValuesIn(IMAGE_SHA256_BASELINE));
 
-// Test image files and their expected MD5 sums.
+// Test image files and their expected SHA-256 sums.
 const static std::vector<std::pair<const std::string,
-                                   const std::string>> IMAGE_MD5_MERGED = {
-  { "testout_tilem_420_Q95_8x8.ppm", "66bd869b315a32a00fef1a025661ce72" },
-  { "testout_tilem_422_Q95_8x8.ppm", "55df1f96bcfb631aedeb940cf3f011f5" },
-  { "testout_tilem_420_Q95_16x16.ppm", "bf9ec2ab4875abb2efcce8f876fe2c2a" },
-  { "testout_tilem_422_Q95_16x16.ppm", "6502031018c2d2f69bc6353347f8df4d" },
-  { "testout_tilem_420_Q95_32x32.ppm", "bf9ec2ab4875abb2efcce8f876fe2c2a" },
-  { "testout_tilem_422_Q95_32x32.ppm", "6502031018c2d2f69bc6353347f8df4d" },
-  { "testout_tilem_420_Q95_64x64.ppm", "bf9ec2ab4875abb2efcce8f876fe2c2a" },
-  { "testout_tilem_422_Q95_64x64.ppm", "6502031018c2d2f69bc6353347f8df4d" },
-  { "testout_tilem_420_Q95_128x128.ppm", "bf9ec2ab4875abb2efcce8f876fe2c2a" },
-  { "testout_tilem_422_Q95_128x128.ppm", "6502031018c2d2f69bc6353347f8df4d" },
+                                   const std::string>> IMAGE_SHA256_MERGED = {
+  { "testout_tilem_420_Q95_8x8.ppm",
+    "8BA4215D2F8A067A8D16AD12B8A514242DDFEB6ADCE898FFDAD44BAF965D13B2" },
+  { "testout_tilem_422_Q95_8x8.ppm",
+    "DFB68CA806FBCE3043A85805318BC5EC60F40739A21D3A38326DF00E8B7CDAA5" },
+  { "testout_tilem_420_Q95_16x16.ppm",
+    "D196CE16600CB103C6D8D4A8BE6B184EAB96604285F32FECCC86AC0DF5FEA689" },
+  { "testout_tilem_422_Q95_16x16.ppm",
+    "8787297288EFD9956A5379C72E52E8BD76E67DCA1FDB308C62B76DFF4C7D8CFF" },
+  { "testout_tilem_420_Q95_32x32.ppm",
+    "D196CE16600CB103C6D8D4A8BE6B184EAB96604285F32FECCC86AC0DF5FEA689" },
+  { "testout_tilem_422_Q95_32x32.ppm",
+    "8787297288EFD9956A5379C72E52E8BD76E67DCA1FDB308C62B76DFF4C7D8CFF" },
+  { "testout_tilem_420_Q95_64x64.ppm",
+    "D196CE16600CB103C6D8D4A8BE6B184EAB96604285F32FECCC86AC0DF5FEA689" },
+  { "testout_tilem_422_Q95_64x64.ppm",
+    "8787297288EFD9956A5379C72E52E8BD76E67DCA1FDB308C62B76DFF4C7D8CFF" },
+  { "testout_tilem_420_Q95_128x128.ppm",
+    "D196CE16600CB103C6D8D4A8BE6B184EAB96604285F32FECCC86AC0DF5FEA689" },
+  { "testout_tilem_422_Q95_128x128.ppm",
+    "8787297288EFD9956A5379C72E52E8BD76E67DCA1FDB308C62B76DFF4C7D8CFF" },
 };
 
 class TJBenchTestMerged : public
@@ -167,14 +194,11 @@ TEST_P(TJBenchTestMerged, TestTileMerged) {
   // Construct path for test image file.
   base::FilePath test_image_path(GetTargetDirectory());
   test_image_path = test_image_path.AppendASCII(std::get<0>(GetParam()));
-  // Read test image as string and compute MD5 sum.
-  std::string test_image_data;
-  ASSERT_TRUE(base::ReadFileToString(test_image_path, &test_image_data));
-  const std::string md5 = base::MD5String(test_image_data);
-  // Compare expected MD5 sum against that of test image.
-  EXPECT_EQ(std::get<1>(GetParam()), md5);
+
+  // Compare expected SHA-256 sum against that of test image.
+  EXPECT_TRUE(CompareFileAndSha256(test_image_path, std::get<1>(GetParam())));
 }
 
 INSTANTIATE_TEST_SUITE_P(TestTileMerged,
                          TJBenchTestMerged,
-                         ::testing::ValuesIn(IMAGE_MD5_MERGED));
+                         ::testing::ValuesIn(IMAGE_SHA256_MERGED));

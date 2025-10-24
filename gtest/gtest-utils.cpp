@@ -18,8 +18,14 @@
  * 3. This notice may not be removed or altered from any source distribution.
  */
 
+#include "base/logging.h"
+#include "base/strings/string_number_conversions.h"
 #include "base/strings/utf_string_conversions.h"
+#include "crypto/hash.h"
 #include "gtest-utils.h"
+
+#include <string_view>
+#include <vector>
 
 #if defined(OS_WIN)
 std::wstring GetTargetDirectory() {
@@ -48,13 +54,18 @@ void GetTestFilePath(base::FilePath* path, const std::string filename) {
   ASSERT_TRUE(base::PathExists(*path));
 }
 
-bool CompareFileAndMD5(const base::FilePath& path,
-                       const std::string expected_md5) {
-  // Read the output file and compute the MD5.
-  std::string output;
-  if (!base::ReadFileToString(path, &output)) {
+bool CompareFileAndSha256(const base::FilePath& path,
+                          std::string_view expected_sha256) {
+  // Read the output file and compute the SHA-256.
+  std::optional<std::vector<uint8_t>> output = base::ReadFileToBytes(path);
+  if (!output) {
     return false;
   }
-  const std::string md5 = base::MD5String(output);
-  return expected_md5 == md5;
+  const std::string sha256 = base::HexEncode(crypto::hash::Sha256(*output));
+  if (expected_sha256 != sha256) {
+    LOG(ERROR) << "SHA256_HASH: " << path.BaseName().MaybeAsASCII() << ": "
+               << sha256;
+    return false;
+  }
+  return true;
 }
