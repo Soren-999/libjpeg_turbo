@@ -53,9 +53,10 @@ TEST(JPEGTranTest, ICC) {
   // Generate test image file.
   EXPECT_EQ(jpegtran(8, command_line), 0);
 
-  // Compare expected MD5 sum against that of test image.
-  const std::string EXPECTED_MD5 = "31d121e57b6c2934c890a7fc7763bcd4";
-  EXPECT_TRUE(CompareFileAndMD5(output_path, EXPECTED_MD5));
+  // Compare expected SHA-256 sum against that of test image.
+  const std::string EXPECTED_SHA256 =
+      "8AE8FA559AAEC4D03A787E9E5646F7178D3DD2C3716EAA27A815379401AEB19A";
+  EXPECT_TRUE(CompareFileAndSha256(output_path, EXPECTED_SHA256));
 }
 
 TEST(JPEGTranTest, Crop) {
@@ -81,9 +82,10 @@ TEST(JPEGTranTest, Crop) {
   // Generate test image file.
   EXPECT_EQ(jpegtran(8, command_line), 0);
 
-  // Compare expected MD5 sum against that of test image.
-  const std::string EXPECTED_MD5 = "b4197f377e621c4e9b1d20471432610d";
-  EXPECT_TRUE(CompareFileAndMD5(output_path, EXPECTED_MD5));
+  // Compare expected SHA-256 sum against that of test image.
+  const std::string EXPECTED_SHA256 =
+      "AE5FB62EF4EE64807D984D0BE08D1619D998D660AFE5DD605CE553DEE84DB83D";
+  EXPECT_TRUE(CompareFileAndSha256(output_path, EXPECTED_SHA256));
 }
 
 #ifdef C_ARITH_CODING_SUPPORTED
@@ -106,9 +108,10 @@ TEST(JPEGTranTest, ISlow420Ari) {
   // Generate test image file.
   EXPECT_EQ(jpegtran(5, command_line), 0);
 
-  // Compare expected MD5 sum against that of test image.
-  const std::string EXPECTED_MD5 = "e986fb0a637a8d833d96e8a6d6d84ea1";
-  EXPECT_TRUE(CompareFileAndMD5(output_path, EXPECTED_MD5));
+  // Compare expected SHA-256 sum against that of test image.
+  const std::string EXPECTED_SHA256 =
+      "4672C7F08864CD0A8C73A4FA4B66CA32B635D38464551C1ECF06564AE8C89B38";
+  EXPECT_TRUE(CompareFileAndSha256(output_path, EXPECTED_SHA256));
 }
 
 TEST(JPEGTranTest, ISlow420) {
@@ -129,8 +132,9 @@ TEST(JPEGTranTest, ISlow420) {
   // Generate test image file.
   EXPECT_EQ(jpegtran(4, command_line), 0);
 
-  // Compare expected MD5 sum against that of test image.
-  const std::string EXPECTED_MD5 = "9a68f56bc76e466aa7e52f415d0f4a5f";
-  EXPECT_TRUE(CompareFileAndMD5(output_path, EXPECTED_MD5));
+  // Compare expected SHA-256 sum against that of test image.
+  const std::string EXPECTED_SHA256 =
+      "491679B8057739B3C8E5BACD1E918EFB1691D271CBBD69820FF8D480DCB90963";
+  EXPECT_TRUE(CompareFileAndSha256(output_path, EXPECTED_SHA256));
 }
 #endif

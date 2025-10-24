@@ -23,12 +23,12 @@
 
 #include "base/files/file.h"
 #include "base/files/file_util.h"
-#include "base/hash/md5.h"
 #include "base/path_service.h"
 #include "gtest-utils.h"
 
 #include <gtest/gtest.h>
 #include <string>
+#include <string_view>
 
 // Returns the absolute path of the test output directory as a string.
 // On Android this path is /sdcard; on all other platforms it is the current
@@ -47,9 +47,9 @@ std::string GetTargetDirectory();
 void GetTestFilePath(base::FilePath* path,
                      const std::string filename);
 
-// Returns true if the MD5 sum of the file at the given |path| matches that of
-// the |expected_md5|, false otherwise.
-bool CompareFileAndMD5(const base::FilePath& path,
-                       const std::string expected_md5);
+// Returns true if the SHA-256 sum of the file at the given |path| matches that
+// of the |expected_sha256|, false otherwise.
+bool CompareFileAndSha256(const base::FilePath& path,
+                          std::string_view expected_sha256);
 
 #endif // THIRD_PARTY_LIBJPEG_TURBO_GTEST_UTILS_H_
