@@ -50,6 +50,23 @@
       "message": "cblume: PTAL!",
       "revId": "5671c32fe565a5c6000eb3a31bf610c996fa51c6",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4c14a9ad_450143ef",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1133035
+      },
+      "writtenOn": "2025-10-27T17:34:11Z",
+      "side": 1,
+      "message": "jonathan.wright: Could you take a look at this libjpeg change?",
+      "revId": "5671c32fe565a5c6000eb3a31bf610c996fa51c6",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
