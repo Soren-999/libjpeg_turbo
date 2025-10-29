@@ -156,6 +156,41 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "18fa488d_2e5393fc",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1133035
+      },
+      "writtenOn": "2025-10-29T18:32:25Z",
+      "side": 1,
+      "message": "I see! I can switch this to use the non-deprecated MD5 API [here](https://crsrc.org/c/crypto/obsolete/md5.h). Let me know if you feel strongly about changing to MD5 from upstream instead.",
+      "parentUuid": "4d126c77_b4631fc1",
+      "revId": "5671c32fe565a5c6000eb3a31bf610c996fa51c6",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "098c1e2a_eb9c00bc",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1133035
+      },
+      "writtenOn": "2025-10-29T18:32:25Z",
+      "side": 1,
+      "message": "Thanks for taking a look! Replied to comments while I work on the changes.\n\n(moving rbyers to cc)",
+      "revId": "5671c32fe565a5c6000eb3a31bf610c996fa51c6",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "8e21946d_6153358c",
         "filename": "BUILD.gn",
         "patchSetId": 2
@@ -167,6 +202,30 @@
       "writtenOn": "2025-10-29T18:07:41Z",
       "side": 1,
       "message": "There seem to be a lot of questionable formatting changes in this file - can we go revert them?",
+      "range": {
+        "startLine": 272,
+        "startChar": 1,
+        "endLine": 285,
+        "endChar": 21
+      },
+      "revId": "5671c32fe565a5c6000eb3a31bf610c996fa51c6",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "43e07842_ba7c1ce9",
+        "filename": "BUILD.gn",
+        "patchSetId": 2
+      },
+      "lineNbr": 285,
+      "author": {
+        "id": 1133035
+      },
+      "writtenOn": "2025-10-29T18:32:25Z",
+      "side": 1,
+      "message": "I\u0027m not super happy with the changes here either, but that\u0027s what `git cl format` did. I think in general we try not to undo git cl format changes since it would force every contributor to have to manually undo them every time. Happy to change it back if you feel strongly about it though!",
+      "parentUuid": "8e21946d_6153358c",
       "range": {
         "startLine": 272,
         "startChar": 1,
