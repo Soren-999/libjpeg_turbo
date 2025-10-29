@@ -101,6 +101,23 @@
       "message": "friendly ping! @jonathan.wright@arm.com or @cblume@chromium.org would appreciate a review! This is the last usage of base::MD5String() and is blocking its deprecation.",
       "revId": "5671c32fe565a5c6000eb3a31bf610c996fa51c6",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0c71c7ff_47e49fb5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1133035
+      },
+      "writtenOn": "2025-10-29T18:00:56Z",
+      "side": 1,
+      "message": "rbyers: mind taking a look? I\u0027m having a hard time contacting the current owners of the code. One of them is external and the other two have left Google.",
+      "revId": "5671c32fe565a5c6000eb3a31bf610c996fa51c6",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
