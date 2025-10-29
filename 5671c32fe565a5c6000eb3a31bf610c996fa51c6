@@ -135,6 +135,46 @@
       "message": "I\u0027ll need an Owners-Override since this code is in a nested repo.",
       "revId": "5671c32fe565a5c6000eb3a31bf610c996fa51c6",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4d126c77_b4631fc1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1247893
+      },
+      "writtenOn": "2025-10-29T18:07:41Z",
+      "side": 1,
+      "message": "I\u0027m not convinced this is the best way to remove the dependency on base::MD5*.\n\n\nWe\u0027re using MD5 to be consistent with the known-good values provided by upstream. If we move to some other hash function it becomes harder to update if the implementation (and the known-good hashes) change upstream. (These things have changed in the past.)\n\n\nI\u0027d be happier with a change that imported the MD5 files from upstream[1] if we must remove the dependency on base::MD5*.\n\n\n[1] https://github.com/libjpeg-turbo/libjpeg-turbo/tree/main/src/md5",
+      "revId": "5671c32fe565a5c6000eb3a31bf610c996fa51c6",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8e21946d_6153358c",
+        "filename": "BUILD.gn",
+        "patchSetId": 2
+      },
+      "lineNbr": 285,
+      "author": {
+        "id": 1247893
+      },
+      "writtenOn": "2025-10-29T18:07:41Z",
+      "side": 1,
+      "message": "There seem to be a lot of questionable formatting changes in this file - can we go revert them?",
+      "range": {
+        "startLine": 272,
+        "startChar": 1,
+        "endLine": 285,
+        "endChar": 21
+      },
+      "revId": "5671c32fe565a5c6000eb3a31bf610c996fa51c6",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
