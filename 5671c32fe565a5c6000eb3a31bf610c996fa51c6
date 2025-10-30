@@ -207,6 +207,42 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "5cea1001_5b4e3de2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1247893
+      },
+      "writtenOn": "2025-10-30T01:35:43Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "1e8a6d8c_005cb29f",
+      "revId": "5671c32fe565a5c6000eb3a31bf610c996fa51c6",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b2b3c438_abef12b3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1247893
+      },
+      "writtenOn": "2025-10-30T01:35:43Z",
+      "side": 1,
+      "message": "Thanks for refactoring - I\u0027m happy with using MD5 from crypto/. LGTM.",
+      "parentUuid": "6f60d824_949a1334",
+      "revId": "5671c32fe565a5c6000eb3a31bf610c996fa51c6",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "8e21946d_6153358c",
@@ -268,6 +304,30 @@
       "side": 1,
       "message": "[Policy](https://chromium.googlesource.com/chromium/src/+/main/docs/clang_format.md#are-robots-taking-over-my-freedom-to-choose-where-newlines-go)",
       "parentUuid": "43e07842_ba7c1ce9",
+      "range": {
+        "startLine": 272,
+        "startChar": 1,
+        "endLine": 285,
+        "endChar": 21
+      },
+      "revId": "5671c32fe565a5c6000eb3a31bf610c996fa51c6",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c2372c52_1c0618e2",
+        "filename": "BUILD.gn",
+        "patchSetId": 2
+      },
+      "lineNbr": 285,
+      "author": {
+        "id": 1247893
+      },
+      "writtenOn": "2025-10-30T01:35:43Z",
+      "side": 1,
+      "message": "Thanks for confirmation that this is what git cl format did. Looking more closely I think I understand why it has made this change.\n\n\nLGTM.",
+      "parentUuid": "aeaca942_74aff112",
       "range": {
         "startLine": 272,
         "startChar": 1,
