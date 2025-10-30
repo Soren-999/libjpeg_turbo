@@ -16,6 +16,24 @@
       "message": "Since we don\u0027t have any bots to test this change prior to commit, please confirm that you\u0027ve built and run libjpeg_turbo_unittests, and all tests passed?",
       "revId": "8be5f5940858b6e506a9d61174498eaff5f81d57",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "77f12eb2_7b565c1c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1133035
+      },
+      "writtenOn": "2025-10-30T14:43:56Z",
+      "side": 1,
+      "message": "That\u0027s right. I built libjpeg_turbo_unittests and all tests passed. Changes to this repo don\u0027t roll automatically, do they? I hoping that if there are any issues, they will show up when rolling the DEPS on the main repo.",
+      "parentUuid": "744cd195_7662596a",
+      "revId": "8be5f5940858b6e506a9d61174498eaff5f81d57",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
