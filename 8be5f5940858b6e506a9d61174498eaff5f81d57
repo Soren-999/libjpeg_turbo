@@ -34,6 +34,24 @@
       "parentUuid": "744cd195_7662596a",
       "revId": "8be5f5940858b6e506a9d61174498eaff5f81d57",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0c0c9b79_e3010ae7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1247893
+      },
+      "writtenOn": "2025-10-30T15:25:15Z",
+      "side": 1,
+      "message": "I don\u0027t believe changes roll automatically - at least they didn\u0027t used to the last time we needed to update - so we\u0027ll need a DEPS roll. Can you set that up?\n\nTo be perfectly honest, I\u0027m very relaxed about this change rolling because none of the changes are in files built into Chromium targets, the MD5 was only used in our local libjpeg_turbo_unittests binary.",
+      "parentUuid": "77f12eb2_7b565c1c",
+      "revId": "8be5f5940858b6e506a9d61174498eaff5f81d57",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
