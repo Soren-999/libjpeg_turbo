@@ -105,6 +105,24 @@
       "parentUuid": "1fe9e29e_704281d1",
       "revId": "8be5f5940858b6e506a9d61174498eaff5f81d57",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0362dbea_8a2abc22",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1189229
+      },
+      "writtenOn": "2025-11-03T18:34:57Z",
+      "side": 1,
+      "message": "Err whoops. Not Facebook Messenger. I misremembered what Google\u0027s product was called before. I guess it is now Google Chat? We both have @chromum.org addresses provided through Google services. And I feel like it was the standard way to DM back when working on Chromium was my job.\n\nBuuuut I see you did ping me on Slack. Hrmm. Okay, I\u0027ll update my name to be more clear. Thank you 😊",
+      "parentUuid": "f503b9a6_99b82e47",
+      "revId": "8be5f5940858b6e506a9d61174498eaff5f81d57",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ],
   "submitRequirementResults": [
