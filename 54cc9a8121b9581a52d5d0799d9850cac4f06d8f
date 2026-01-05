@@ -119,6 +119,24 @@
       "message": "Thank you! Could you also click \"Submit\"? I don\u0027t have permissions for that over here.",
       "revId": "54cc9a8121b9581a52d5d0799d9850cac4f06d8f",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1ab68c23_38c049f7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1001562
+      },
+      "writtenOn": "2026-01-05T20:04:43Z",
+      "side": 1,
+      "message": "I also don\u0027t see the \"Submit\" button. Note that the \"Review-Enforcement\" field of this CL says \"Unsatisfied\". I think you need another review by a trusted contributor.",
+      "parentUuid": "dd0239bc_1a70f694",
+      "revId": "54cc9a8121b9581a52d5d0799d9850cac4f06d8f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
