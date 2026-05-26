@@ -16,6 +16,23 @@
       "message": "Jonathan, can you PTAL once more? Thanks!",
       "revId": "640f254ad0fa03f6b1f29f89b7dd9366f2f6e533",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8465af51_29b56db3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1116033
+      },
+      "writtenOn": "2026-05-26T16:53:31Z",
+      "side": 1,
+      "message": "lgtm ty!",
+      "revId": "640f254ad0fa03f6b1f29f89b7dd9366f2f6e533",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
